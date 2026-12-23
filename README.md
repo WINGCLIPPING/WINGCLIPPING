@@ -1,13 +1,8 @@
-## SPYGLASS
-
-
-<p align="center"> <img src="https://github.com/CLIPP3DWINGS/CLIPP3DWINGS/blob/b89fc8becfa4daa69e721198286ce3c34152dcff/453%20sin%20t%C3%ADtulo_20260801031247.png" width="900"/> 
 
 
 <img src="https://github.com/CLIPP3DWINGS/CLIPP3DWINGS/blob/e445a231585658c1fb0a16d5c537cb20fd84c4ed/449%20sin%20t%C3%ADtulo_20260731220923.png" width="700"/>
 
-  <p align="center"> <img src="https://github.com/WINGCLIPPING/WINGCLIPPING/blob/c480f622622cd957698ab4e472274ccea3bdafa1/453%20sin%20t%C3%ADtulo_20260801231139.png" width="500"/>
-
+  
 
 <p align="center"> <a href="wip">
   <img src="https://github.com/CLIPP3DWINGS/CLIPP3DWINGS/blob/ac51dec32baaca1305315bca094da9b1e1f20e44/442%20sin%20t%C3%ADtulo_20260801042341.png" width="500">
